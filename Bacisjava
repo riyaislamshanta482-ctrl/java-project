@@ -1,0 +1,7 @@
+java
+Copy code
+public class Bacisjava {
+    public static void main(String[] args) {
+        System.out.println("Hello, Java + VS Code!");
+    }
+}
